@@ -149,6 +149,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
 | 543 | Diameter of Binary Tree | Trees | Post-Order DFS / Subtree Depth Aggregation | O(n) | O(h) |
+| 567 | Permutation in String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 572 | Subtree of Another Tree | Trees | Recursive DFS + Same Tree Helper | O(n * m) | O(h) |
 | 621 | Task Scheduler | Heap | Greedy Frequency Scheduling & Idle Slots Formula | O(n) | O(1) |
 | 678 | Valid Parenthesis String | Greedy | Greedy Range of Open Parentheses [cmin, cmax] | O(n) | O(1) |
