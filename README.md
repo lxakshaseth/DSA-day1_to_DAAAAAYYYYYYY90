@@ -128,6 +128,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 239 | Sliding Window Maximum | Sliding Window | Monotonic Decreasing Deque | O(n) | O(k) |
 | 240 | Search a 2D Matrix II | Binary Search | Stepwise Search from Top-Right (Row/Column Pruning) | O(m + n) | O(1) |
 | 242 | Valid Anagram | Arrays & Hashing | 26-Letter Frequency Array | O(n) | O(1) |
+| 253 | Meeting Rooms II | Intervals | Min-Heap Room Allocation by Meeting End Times | O(n log n) | O(n) |
 | 268 | Missing Number | Bit Manipulation | XOR Index-Value Cancellation | O(n) | O(1) |
 | 287 | Find the Duplicate Number | Linked List | Floyd's Tortoise and Hare (Cycle Detection) | O(n) | O(1) |
 | 295 | Find Median from Data Stream | Heap | Two Balanced Heaps (Max-Heap + Min-Heap) | O(log n) add / O(1) find | O(n) |
