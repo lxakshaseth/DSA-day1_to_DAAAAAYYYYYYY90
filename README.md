@@ -149,6 +149,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
 | 543 | Diameter of Binary Tree | Trees | Post-Order DFS / Subtree Depth Aggregation | O(n) | O(h) |
+| 567 | Permutation in String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 572 | Subtree of Another Tree | Trees | Recursive DFS + Same Tree Helper | O(n * m) | O(h) |
 | 621 | Task Scheduler | Heap | Greedy Frequency Scheduling & Idle Slots Formula | O(n) | O(1) |
 | 678 | Valid Parenthesis String | Greedy | Greedy Range of Open Parentheses [cmin, cmax] | O(n) | O(1) |
@@ -169,6 +170,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 1448 | Count Good Nodes in Binary Tree | Trees | Pre-Order DFS with Running Maximum | O(n) | O(h) |
 | 1462 | Course Schedule IV | Advanced Graphs | Floyd-Warshall Transitive Closure (All-Pairs Reachability) | O(V^3 + Q) | O(V^2) |
 | 1584 | Min Cost to Connect All Points | Advanced Graphs | Prim's Algorithm (Dense MST Optimization) | O(V^2) | O(V) |
+| 1851 | Minimum Interval to Include Each Query | Intervals | Offline Query Sorting + Min-Heap Sweep-Line | O(N log N + Q log Q) | O(N + Q) |
 | 1899 | Merge Triplets to Form Target Triplet | Greedy | Greedy Component Filtering & Union Matching | O(n) | O(1) |
 | 2013 | Detect Squares | Math & Geometry | 2D Frequency Matrix + Diagonal Point Pairing | O(1) add / O(n) count | O(C^2 + n) |
 
