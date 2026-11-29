@@ -183,7 +183,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 
 - **Language**: Java 21 (JDK 21)
 - **Version Control**: Git & GitHub
-- **Editor**: VS Code / Antigravity IDE
+- **Editor**: VS Code 
 - **Core Topics Covered**:
   - Hashing & Custom HashMaps
   - Arrays & Two Pointers
