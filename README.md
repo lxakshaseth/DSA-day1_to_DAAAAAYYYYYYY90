@@ -169,6 +169,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 787 | Cheapest Flights Within K Stops | Advanced Graphs | Bellman-Ford (Level-by-Level Edge Relaxation) | O(k * E) | O(n) |
 | 853 | Car Fleet | Stack | Position Sorting + Monotonic Arrival-Time Tracking | O(n log n) | O(n) |
 | 875 | Koko Eating Bananas | Binary Search | Binary Search on Eating Speed Answer Space | O(n log maxPile) | O(1) |
+| 973 | K Closest Points to Origin | Heap | Randomized Quickselect (3-Way Partitioning) | O(n) avg | O(1) |
 | 981 | Time Based Key-Value Store | Binary Search | HashMap + Chronological ArrayList + Binary Search | O(1) set / O(log n) get | O(N) |
 | 994 | Rotting Oranges | Graphs | Multi-Source Breadth-First Search (BFS) | O(m * n) | O(m * n) |
 | 1046 | Last Stone Weight | Heap | Max-Heap Simulation | O(n log n) | O(n) |
