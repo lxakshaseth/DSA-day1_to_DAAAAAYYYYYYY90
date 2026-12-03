@@ -46,6 +46,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 36 | Valid Sudoku | Arrays & Hashing | Single-Pass Boolean Lookup Arrays | O(1) | O(1) |
 | 39 | Combination Sum | Backtracking | Backtracking with element reuse | O(2^(target/min)) | O(target/min) |
 | 40 | Combination Sum II | Backtracking | Sorting + Backtracking with Duplicate and Exceeded-Sum Pruning | O(2^n) | O(n) |
+| 41 | First Missing Positive | Arrays & Hashing | In-Place Cyclic Sort (Index Placement) | O(n) | O(1) |
 | 42 | Trapping Rain Water | Two Pointers | Two Pointers with leftMax & rightMax Tracking | O(n) | O(1) |
 | 43 | Multiply Strings | Math & Geometry | Positional Elementary Multiplication Array | O(m * n) | O(m + n) |
 | 45 | Jump Game II | Greedy | Greedy Level-by-Level Range Expansion | O(n) | O(1) |
