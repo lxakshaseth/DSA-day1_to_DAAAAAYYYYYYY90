@@ -40,6 +40,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 22 | Generate Parentheses | Backtracking | Backtracking with Open & Close Counters | O(4^n / sqrt(n)) | O(n) |
 | 23 | Merge k Sorted Lists | Linked List | Divide & Conquer (Bottom-Up Pairwise Merge) | O(N log k) | O(1) |
 | 25 | Reverse Nodes in k-Group | Linked List | Iterative In-Place Reversal with Dummy Head | O(n) | O(1) |
+| 28 | Find the Index of the First Occurrence in a String | Strings | Knuth-Morris-Pratt (KMP) Prefix-Suffix Table | O(n + m) | O(m) |
 | 30 | Substring with Concatenation of All Words | Sliding Window | Multi-Offset Sliding Window + Frequency HashMap | O(n) | O(m * k) |
 | 32 | Longest Valid Parentheses | Stack | Two-Pass Bidirectional Scan | O(n) | O(1) |
 | 33 | Search in Rotated Sorted Array | Binary Search | Modified Binary Search | O(log n) | O(1) |
