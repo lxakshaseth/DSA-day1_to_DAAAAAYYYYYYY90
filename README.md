@@ -154,6 +154,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 417 | Pacific Atlantic Water Flow | Graphs | Reverse Multi-Source DFS from Ocean Borders | O(m * n) | O(m * n) |
 | 424 | Longest Repeating Character Replacement | Sliding Window | Sliding Window + Character Frequency Array | O(n) | O(1) |
 | 435 | Non-overlapping Intervals | Intervals | Greedy End-Time Interval Scheduling | O(n log n) | O(1) |
+| 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
 | 543 | Diameter of Binary Tree | Trees | Post-Order DFS / Subtree Depth Aggregation | O(n) | O(h) |
