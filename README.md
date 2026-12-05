@@ -40,6 +40,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 22 | Generate Parentheses | Backtracking | Backtracking with Open & Close Counters | O(4^n / sqrt(n)) | O(n) |
 | 23 | Merge k Sorted Lists | Linked List | Divide & Conquer (Bottom-Up Pairwise Merge) | O(N log k) | O(1) |
 | 25 | Reverse Nodes in k-Group | Linked List | Iterative In-Place Reversal with Dummy Head | O(n) | O(1) |
+| 28 | Find the Index of the First Occurrence in a String | Strings | Knuth-Morris-Pratt (KMP) Prefix-Suffix Table | O(n + m) | O(m) |
 | 30 | Substring with Concatenation of All Words | Sliding Window | Multi-Offset Sliding Window + Frequency HashMap | O(n) | O(m * k) |
 | 32 | Longest Valid Parentheses | Stack | Two-Pass Bidirectional Scan | O(n) | O(1) |
 | 33 | Search in Rotated Sorted Array | Binary Search | Modified Binary Search | O(log n) | O(1) |
@@ -62,6 +63,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 57 | Insert Interval | Intervals | Three-Phase Linear Merge | O(n) | O(n) |
 | 58 | Length of Last Word | Strings | Reverse Traversal | O(n) | O(1) |
 | 62 | Unique Paths | 2-D DP | Space-Optimized 1-D DP Array | O(m * n) | O(n) |
+| 64 | Minimum Path Sum | 2-D DP | Space-Optimized 1-D Rolling DP Array | O(m * n) | O(n) |
 | 66 | Plus One | Math & Geometry | Right-to-Left Carry Propagation | O(n) | O(1) |
 | 69 | Sqrt(x) | Binary Search | Binary Search (Overflow-Safe) | O(log x) | O(1) |
 | 70 | Climbing Stairs | 1-D DP | Fibonacci Rolling Variables | O(n) | O(1) |
@@ -153,8 +155,10 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 417 | Pacific Atlantic Water Flow | Graphs | Reverse Multi-Source DFS from Ocean Borders | O(m * n) | O(m * n) |
 | 424 | Longest Repeating Character Replacement | Sliding Window | Sliding Window + Character Frequency Array | O(n) | O(1) |
 | 435 | Non-overlapping Intervals | Intervals | Greedy End-Time Interval Scheduling | O(n log n) | O(1) |
+| 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
+| 542 | 01 Matrix | 2-D DP | Two-Pass Dynamic Programming (Top-Left & Bottom-Right) | O(m * n) | O(1) |
 | 543 | Diameter of Binary Tree | Trees | Post-Order DFS / Subtree Depth Aggregation | O(n) | O(h) |
 | 567 | Permutation in String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 572 | Subtree of Another Tree | Trees | Recursive DFS + Same Tree Helper | O(n * m) | O(h) |
