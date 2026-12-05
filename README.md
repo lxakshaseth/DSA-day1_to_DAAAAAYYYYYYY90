@@ -63,6 +63,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 57 | Insert Interval | Intervals | Three-Phase Linear Merge | O(n) | O(n) |
 | 58 | Length of Last Word | Strings | Reverse Traversal | O(n) | O(1) |
 | 62 | Unique Paths | 2-D DP | Space-Optimized 1-D DP Array | O(m * n) | O(n) |
+| 64 | Minimum Path Sum | 2-D DP | Space-Optimized 1-D Rolling DP Array | O(m * n) | O(n) |
 | 66 | Plus One | Math & Geometry | Right-to-Left Carry Propagation | O(n) | O(1) |
 | 69 | Sqrt(x) | Binary Search | Binary Search (Overflow-Safe) | O(log x) | O(1) |
 | 70 | Climbing Stairs | 1-D DP | Fibonacci Rolling Variables | O(n) | O(1) |
