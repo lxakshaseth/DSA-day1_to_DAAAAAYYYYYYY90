@@ -170,6 +170,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 684 | Redundant Connection | Graphs | Disjoint Set Union (Union-Find with Rank & Path Compression) | O(n * alpha(n)) | O(n) |
 | 703 | Kth Largest Element in a Stream | Heap | Min-Heap PriorityQueue Capped at Size k | O(log k) add | O(k) |
 | 704 | Binary Search | Binary Search | Classical Two-Pointer Binary Search | O(log n) | O(1) |
+| 721 | Accounts Merge | Graphs | Disjoint Set Union (DSU) over Account Indices + Email Sorting | O(N * alpha(A) + N log N) | O(N) |
 | 739 | Daily Temperatures | Stack | Monotonic Decreasing Stack | O(n) | O(n) |
 | 743 | Network Delay Time | Advanced Graphs | Dijkstra's Algorithm with Min-Heap | O((V + E) log V) | O(V + E) |
 | 746 | Min Cost Climbing Stairs | 1-D DP | Space-Optimized Rolling DP Variables | O(n) | O(1) |
