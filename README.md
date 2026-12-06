@@ -123,6 +123,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 213 | House Robber II | 1-D DP | Two-Pass Space-Optimized Circular DP | O(n) | O(1) |
 | 215 | Kth Largest Element in an Array | Heap | Min-Heap (PriorityQueue) of size k | O(n log k) | O(k) |
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
+| 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
 | 235 | Lowest Common Ancestor of a BST | Trees | Iterative BST Split Point Search | O(h) | O(1) |
