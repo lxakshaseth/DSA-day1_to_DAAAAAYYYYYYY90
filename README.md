@@ -104,6 +104,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 141 | Linked List Cycle | Linked List | Floyd's Tortoise and Hare | O(n) | O(1) |
 | 143 | Reorder List | Linked List | Fast-Slow Middle Split + Reverse + Interleave Merge | O(n) | O(1) |
 | 146 | LRU Cache | Linked List | HashMap + Doubly Linked List | O(1) all ops | O(capacity) |
+| 148 | Sort List | Linked List | Bottom-Up Iterative Merge Sort | O(n log n) | O(1) |
 | 150 | Evaluate Reverse Polish Notation | Stack | Stack-based Operand Evaluation | O(n) | O(n) |
 | 152 | Maximum Product Subarray | 1-D DP | Modified Kadane's Algorithm (Min / Max Tracking) | O(n) | O(1) |
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search | Modified Binary Search (Pivot Inflection) | O(log n) | O(1) |
@@ -123,6 +124,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 213 | House Robber II | 1-D DP | Two-Pass Space-Optimized Circular DP | O(n) | O(1) |
 | 215 | Kth Largest Element in an Array | Heap | Min-Heap (PriorityQueue) of size k | O(n log k) | O(k) |
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
+| 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
 | 235 | Lowest Common Ancestor of a BST | Trees | Iterative BST Split Point Search | O(h) | O(1) |
@@ -168,6 +170,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 684 | Redundant Connection | Graphs | Disjoint Set Union (Union-Find with Rank & Path Compression) | O(n * alpha(n)) | O(n) |
 | 703 | Kth Largest Element in a Stream | Heap | Min-Heap PriorityQueue Capped at Size k | O(log k) add | O(k) |
 | 704 | Binary Search | Binary Search | Classical Two-Pointer Binary Search | O(log n) | O(1) |
+| 721 | Accounts Merge | Graphs | Disjoint Set Union (DSU) over Account Indices + Email Sorting | O(N * alpha(A) + N log N) | O(N) |
 | 739 | Daily Temperatures | Stack | Monotonic Decreasing Stack | O(n) | O(n) |
 | 743 | Network Delay Time | Advanced Graphs | Dijkstra's Algorithm with Min-Heap | O((V + E) log V) | O(V + E) |
 | 746 | Min Cost Climbing Stairs | 1-D DP | Space-Optimized Rolling DP Variables | O(n) | O(1) |
