@@ -70,6 +70,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 72 | Edit Distance | 2-D DP | Space-Optimized 1-D Rolling DP Array | O(m * n) | O(min(m, n)) |
 | 73 | Set Matrix Zeroes | Math & Geometry | In-Place Row & Column Markers | O(m * n) | O(1) |
 | 74 | Search a 2D Matrix | Binary Search | Virtual 1-D Binary Search | O(log(m * n)) | O(1) |
+| 75 | Sort Colors | Two Pointers | Dutch National Flag Three-Way Partition | O(n) | O(1) |
 | 76 | Minimum Window Substring | Sliding Window | Sliding Window + ASCII Frequency Array | O(m + n) | O(1) |
 | 77 | Combinations | Backtracking | Backtracking with Pruning | O(k * C(n, k)) | O(k) |
 | 78 | Subsets | Backtracking | Recursive Backtracking / Bit Manipulation | O(n * 2^n) | O(n) |
