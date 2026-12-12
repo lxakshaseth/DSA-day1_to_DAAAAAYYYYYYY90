@@ -112,6 +112,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search | Modified Binary Search (Pivot Inflection) | O(log n) | O(1) |
 | 155 | Min Stack | Stack | Two-Stack Minimum Tracking | O(1) all ops | O(n) |
 | 167 | Two Sum II - Input Array Is Sorted | Two Pointers | Two Pointers (Left / Right) | O(n) | O(1) |
+| 189 | Rotate Array | Arrays & Hashing | Three-Step In-Place Array Reversal | O(n) | O(1) |
 | 190 | Reverse Bits | Bit Manipulation | Bitwise Shift and Masking | O(1) | O(1) |
 | 191 | Number of 1 Bits | Bit Manipulation | Brian Kernighan's n & (n - 1) | O(k) | O(1) |
 | 198 | House Robber | 1-D DP | Space-Optimized Rolling DP | O(n) | O(1) |
