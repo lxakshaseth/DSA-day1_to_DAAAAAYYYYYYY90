@@ -130,6 +130,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
 | 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
+| 227 | Basic Calculator II | Stack | Single-Pass Stack-Free Precedence Tracking | O(n) | O(1) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
 | 234 | Palindrome Linked List | Linked List | Fast-Slow Split + In-Place Second-Half Reversal | O(n) | O(1) |
 | 235 | Lowest Common Ancestor of a BST | Trees | Iterative BST Split Point Search | O(h) | O(1) |
@@ -143,6 +144,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 261 | Graph Valid Tree | Graphs | Disjoint Set Union (Cycle Detection & Connectivity) | O(n * alpha(n)) | O(n) |
 | 268 | Missing Number | Bit Manipulation | XOR Index-Value Cancellation | O(n) | O(1) |
 | 269 | Alien Dictionary | Advanced Graphs | Directed Graph Construction + Kahn's Algorithm (BFS) | O(C) | O(1) |
+| 279 | Perfect Squares | 1-D DP | Bottom-Up 1-D DP (Unbounded Square Choices) | O(n * sqrt(n)) | O(n) |
 | 286 | Walls and Gates | Graphs | Multi-Source Breadth-First Search (BFS) from Gates | O(m * n) | O(m * n) |
 | 287 | Find the Duplicate Number | Linked List | Floyd's Tortoise and Hare (Cycle Detection) | O(n) | O(1) |
 | 295 | Find Median from Data Stream | Heap | Two Balanced Heaps (Max-Heap + Min-Heap) | O(log n) add / O(1) find | O(n) |
