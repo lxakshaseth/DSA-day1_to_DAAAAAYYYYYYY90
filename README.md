@@ -146,6 +146,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 268 | Missing Number | Bit Manipulation | XOR Index-Value Cancellation | O(n) | O(1) |
 | 269 | Alien Dictionary | Advanced Graphs | Directed Graph Construction + Kahn's Algorithm (BFS) | O(C) | O(1) |
 | 279 | Perfect Squares | 1-D DP | Bottom-Up 1-D DP (Unbounded Square Choices) | O(n * sqrt(n)) | O(n) |
+| 283 | Move Zeroes | Two Pointers | In-Place Two-Pointer Compaction (Minimal Swaps) | O(n) | O(1) |
 | 286 | Walls and Gates | Graphs | Multi-Source Breadth-First Search (BFS) from Gates | O(m * n) | O(m * n) |
 | 287 | Find the Duplicate Number | Linked List | Floyd's Tortoise and Hare (Cycle Detection) | O(n) | O(1) |
 | 295 | Find Median from Data Stream | Heap | Two Balanced Heaps (Max-Heap + Min-Heap) | O(log n) add / O(1) find | O(n) |
