@@ -146,6 +146,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 268 | Missing Number | Bit Manipulation | XOR Index-Value Cancellation | O(n) | O(1) |
 | 269 | Alien Dictionary | Advanced Graphs | Directed Graph Construction + Kahn's Algorithm (BFS) | O(C) | O(1) |
 | 279 | Perfect Squares | 1-D DP | Bottom-Up 1-D DP (Unbounded Square Choices) | O(n * sqrt(n)) | O(n) |
+| 283 | Move Zeroes | Two Pointers | In-Place Two-Pointer Compaction (Minimal Swaps) | O(n) | O(1) |
 | 286 | Walls and Gates | Graphs | Multi-Source Breadth-First Search (BFS) from Gates | O(m * n) | O(m * n) |
 | 287 | Find the Duplicate Number | Linked List | Floyd's Tortoise and Hare (Cycle Detection) | O(n) | O(1) |
 | 295 | Find Median from Data Stream | Heap | Two Balanced Heaps (Max-Heap + Min-Heap) | O(log n) add / O(1) find | O(n) |
@@ -155,6 +156,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 312 | Burst Balloons | 2-D DP | Interval Dynamic Programming (Reverse Last Burst) | O(n^3) | O(n^2) |
 | 322 | Coin Change | 1-D DP | Bottom-Up DP Table | O(amount * n) | O(amount) |
 | 323 | Number of Connected Components in an Undirected Graph | Graphs | Disjoint Set Union (Union-Find with Rank & Path Compression) | O(V + E * alpha(V)) | O(V) |
+| 328 | Odd Even Linked List | Linked List | In-Place Odd/Even Pointer Splitting & Concatenation | O(n) | O(1) |
 | 329 | Longest Increasing Path in a Matrix | 2-D DP | DFS with Memoization (DAG Dynamic Programming) | O(m * n) | O(m * n) |
 | 332 | Reconstruct Itinerary | Graphs | Hierholzer's Algorithm (Eulerian Path with Min-Heap) | O(E log E) | O(V + E) |
 | 338 | Counting Bits | Bit Manipulation | Bit-Shift DP ans[i >> 1] + (i & 1) | O(n) | O(1) |
@@ -162,6 +164,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
 | 371 | Sum of Two Integers | Bit Manipulation | Bitwise Half-Adder (XOR Sum & AND Carry Shift) | O(1) | O(1) |
 | 394 | Decode String | Stack | Two-Stack Iterative Nested Expression Decoder | O(L) | O(L) |
+| 399 | Evaluate Division | Graphs | Weighted Directed Graph + DFS Path Product | O(E + Q * (V + E)) | O(V + E) |
 | 410 | Split Array Largest Sum | Binary Search | Binary Search on Answer Space + Greedy Partition Check | O(n log(sum - max)) | O(1) |
 | 416 | Partition Equal Subset Sum | 1-D DP | 0/1 Knapsack Space-Optimized DP | O(n * target) | O(target) |
 | 417 | Pacific Atlantic Water Flow | Graphs | Reverse Multi-Source DFS from Ocean Borders | O(m * n) | O(m * n) |
@@ -170,6 +173,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
+| 540 | Single Element in a Sorted Array | Binary Search | Binary Search on Even Index Pairs | O(log n) | O(1) |
 | 542 | 01 Matrix | 2-D DP | Two-Pass Dynamic Programming (Top-Left & Bottom-Right) | O(m * n) | O(1) |
 | 543 | Diameter of Binary Tree | Trees | Post-Order DFS / Subtree Depth Aggregation | O(n) | O(h) |
 | 560 | Subarray Sum Equals K | Arrays & Hashing | Prefix Sum + Frequency HashMap | O(n) | O(n) |
@@ -177,6 +181,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 572 | Subtree of Another Tree | Trees | Recursive DFS + Same Tree Helper | O(n * m) | O(h) |
 | 621 | Task Scheduler | Heap | Greedy Frequency Scheduling & Idle Slots Formula | O(n) | O(1) |
 | 647 | Palindromic Substrings | Two Pointers | Expand Around Center (Odd & Even Centers) | O(n^2) | O(1) |
+| 658 | Find K Closest Elements | Binary Search | Binary Search for Left Window Boundary | O(log(n - k) + k) | O(1) |
 | 678 | Valid Parenthesis String | Greedy | Greedy Range of Open Parentheses [cmin, cmax] | O(n) | O(1) |
 | 684 | Redundant Connection | Graphs | Disjoint Set Union (Union-Find with Rank & Path Compression) | O(n * alpha(n)) | O(n) |
 | 703 | Kth Largest Element in a Stream | Heap | Min-Heap PriorityQueue Capped at Size k | O(log k) add | O(k) |
