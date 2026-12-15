@@ -164,6 +164,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
 | 371 | Sum of Two Integers | Bit Manipulation | Bitwise Half-Adder (XOR Sum & AND Carry Shift) | O(1) | O(1) |
 | 394 | Decode String | Stack | Two-Stack Iterative Nested Expression Decoder | O(L) | O(L) |
+| 399 | Evaluate Division | Graphs | Weighted Directed Graph + DFS Path Product | O(E + Q * (V + E)) | O(V + E) |
 | 410 | Split Array Largest Sum | Binary Search | Binary Search on Answer Space + Greedy Partition Check | O(n log(sum - max)) | O(1) |
 | 416 | Partition Equal Subset Sum | 1-D DP | 0/1 Knapsack Space-Optimized DP | O(n * target) | O(target) |
 | 417 | Pacific Atlantic Water Flow | Graphs | Reverse Multi-Source DFS from Ocean Borders | O(m * n) | O(m * n) |
