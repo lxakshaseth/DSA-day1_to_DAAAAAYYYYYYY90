@@ -179,6 +179,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 572 | Subtree of Another Tree | Trees | Recursive DFS + Same Tree Helper | O(n * m) | O(h) |
 | 621 | Task Scheduler | Heap | Greedy Frequency Scheduling & Idle Slots Formula | O(n) | O(1) |
 | 647 | Palindromic Substrings | Two Pointers | Expand Around Center (Odd & Even Centers) | O(n^2) | O(1) |
+| 658 | Find K Closest Elements | Binary Search | Binary Search for Left Window Boundary | O(log(n - k) + k) | O(1) |
 | 678 | Valid Parenthesis String | Greedy | Greedy Range of Open Parentheses [cmin, cmax] | O(n) | O(1) |
 | 684 | Redundant Connection | Graphs | Disjoint Set Union (Union-Find with Rank & Path Compression) | O(n * alpha(n)) | O(n) |
 | 703 | Kth Largest Element in a Stream | Heap | Min-Heap PriorityQueue Capped at Size k | O(log k) add | O(k) |
