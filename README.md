@@ -160,6 +160,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 328 | Odd Even Linked List | Linked List | In-Place Odd/Even Pointer Splitting & Concatenation | O(n) | O(1) |
 | 329 | Longest Increasing Path in a Matrix | 2-D DP | DFS with Memoization (DAG Dynamic Programming) | O(m * n) | O(m * n) |
 | 332 | Reconstruct Itinerary | Graphs | Hierholzer's Algorithm (Eulerian Path with Min-Heap) | O(E log E) | O(V + E) |
+| 334 | Increasing Triplet Subsequence | Greedy | Greedy Two-Threshold Tracking | O(n) | O(1) |
 | 338 | Counting Bits | Bit Manipulation | Bit-Shift DP ans[i >> 1] + (i & 1) | O(n) | O(1) |
 | 347 | Top K Frequent Elements | Arrays & Hashing | Frequency Map + Bucket Sort | O(n) | O(n) |
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
