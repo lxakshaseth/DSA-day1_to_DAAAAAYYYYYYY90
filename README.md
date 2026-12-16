@@ -32,6 +32,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 10 | Regular Expression Matching | 2-D DP | Dynamic Programming Matrix with Wildcard Handling | O(m * n) | O(m * n) |
 | 11 | Container With Most Water | Two Pointers | Two-Pointer Greedy | O(n) | O(1) |
 | 12 | Integer to Roman | Math & Geometry | Greedy Value-to-Symbol Mapping | O(1) | O(1) |
+| 14 | Longest Common Prefix | Strings | Vertical String Scanning | O(S) | O(1) |
 | 15 | 3Sum | Two Pointers | Sorting + Two Pointers | O(n^2) | O(1) |
 | 17 | Letter Combinations of a Phone Number | Backtracking | Backtracking / Depth-First Search | O(n * 4^n) | O(n) |
 | 19 | Remove Nth Node From End of List | Linked List | Two Pointers (Fast & Slow) + Dummy Head | O(L) | O(1) |
@@ -128,6 +129,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 212 | Word Search II | Tries | Prefix Tree (Trie) + Matrix DFS + Leaf Pruning | O(M * N * 3^L) | O(W * L) |
 | 213 | House Robber II | 1-D DP | Two-Pass Space-Optimized Circular DP | O(n) | O(1) |
 | 215 | Kth Largest Element in an Array | Heap | Min-Heap (PriorityQueue) of size k | O(n log k) | O(k) |
+| 216 | Combination Sum III | Backtracking | Backtracking with Bounded Digits & Sum Pruning | O(k * C(9, k)) | O(k) |
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
 | 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
@@ -159,6 +161,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 328 | Odd Even Linked List | Linked List | In-Place Odd/Even Pointer Splitting & Concatenation | O(n) | O(1) |
 | 329 | Longest Increasing Path in a Matrix | 2-D DP | DFS with Memoization (DAG Dynamic Programming) | O(m * n) | O(m * n) |
 | 332 | Reconstruct Itinerary | Graphs | Hierholzer's Algorithm (Eulerian Path with Min-Heap) | O(E log E) | O(V + E) |
+| 334 | Increasing Triplet Subsequence | Greedy | Greedy Two-Threshold Tracking | O(n) | O(1) |
 | 338 | Counting Bits | Bit Manipulation | Bit-Shift DP ans[i >> 1] + (i & 1) | O(n) | O(1) |
 | 347 | Top K Frequent Elements | Arrays & Hashing | Frequency Map + Bucket Sort | O(n) | O(n) |
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
@@ -187,6 +190,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 703 | Kth Largest Element in a Stream | Heap | Min-Heap PriorityQueue Capped at Size k | O(log k) add | O(k) |
 | 704 | Binary Search | Binary Search | Classical Two-Pointer Binary Search | O(log n) | O(1) |
 | 721 | Accounts Merge | Graphs | Disjoint Set Union (DSU) over Account Indices + Email Sorting | O(N * alpha(A) + N log N) | O(N) |
+| 735 | Asteroid Collision | Stack | Array-Backed Stack Collision Simulation | O(n) | O(n) |
 | 739 | Daily Temperatures | Stack | Monotonic Decreasing Stack | O(n) | O(n) |
 | 743 | Network Delay Time | Advanced Graphs | Dijkstra's Algorithm with Min-Heap | O((V + E) log V) | O(V + E) |
 | 746 | Min Cost Climbing Stairs | 1-D DP | Space-Optimized Rolling DP Variables | O(n) | O(1) |
