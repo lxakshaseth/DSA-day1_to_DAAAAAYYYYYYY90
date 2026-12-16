@@ -129,6 +129,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 212 | Word Search II | Tries | Prefix Tree (Trie) + Matrix DFS + Leaf Pruning | O(M * N * 3^L) | O(W * L) |
 | 213 | House Robber II | 1-D DP | Two-Pass Space-Optimized Circular DP | O(n) | O(1) |
 | 215 | Kth Largest Element in an Array | Heap | Min-Heap (PriorityQueue) of size k | O(n log k) | O(k) |
+| 216 | Combination Sum III | Backtracking | Backtracking with Bounded Digits & Sum Pruning | O(k * C(9, k)) | O(k) |
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
 | 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
