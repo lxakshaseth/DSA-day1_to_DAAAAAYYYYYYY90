@@ -109,6 +109,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 146 | LRU Cache | Linked List | HashMap + Doubly Linked List | O(1) all ops | O(capacity) |
 | 148 | Sort List | Linked List | Bottom-Up Iterative Merge Sort | O(n log n) | O(1) |
 | 150 | Evaluate Reverse Polish Notation | Stack | Stack-based Operand Evaluation | O(n) | O(n) |
+| 151 | Reverse Words in a String | Strings | Reverse Two-Pointer Word Extraction | O(n) | O(n) |
 | 152 | Maximum Product Subarray | 1-D DP | Modified Kadane's Algorithm (Min / Max Tracking) | O(n) | O(1) |
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search | Modified Binary Search (Pivot Inflection) | O(log n) | O(1) |
 | 155 | Min Stack | Stack | Two-Stack Minimum Tracking | O(1) all ops | O(n) |
@@ -201,6 +202,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 846 | Hand of Straights | Greedy | HashMap Chain-Start Greedy Reduction | O(n) | O(n) |
 | 853 | Car Fleet | Stack | Position Sorting + Monotonic Arrival-Time Tracking | O(n log n) | O(n) |
 | 875 | Koko Eating Bananas | Binary Search | Binary Search on Eating Speed Answer Space | O(n log maxPile) | O(1) |
+| 918 | Maximum Sum Circular Subarray | Greedy | Kadane's Max & Min Subarray Complement | O(n) | O(1) |
 | 973 | K Closest Points to Origin | Heap | Randomized Quickselect (3-Way Partitioning) | O(n) avg | O(1) |
 | 981 | Time Based Key-Value Store | Binary Search | HashMap + Chronological ArrayList + Binary Search | O(1) set / O(log n) get | O(N) |
 | 994 | Rotting Oranges | Graphs | Multi-Source Breadth-First Search (BFS) | O(m * n) | O(m * n) |
