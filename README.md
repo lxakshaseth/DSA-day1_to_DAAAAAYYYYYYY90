@@ -167,6 +167,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 347 | Top K Frequent Elements | Arrays & Hashing | Frequency Map + Bucket Sort | O(n) | O(n) |
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
 | 371 | Sum of Two Integers | Bit Manipulation | Bitwise Half-Adder (XOR Sum & AND Carry Shift) | O(1) | O(1) |
+| 373 | Find K Pairs with Smallest Sums | Heap | Min-Heap Multi-Way Sorted Merge | O(k log min(n1, k)) | O(min(n1, k)) |
 | 394 | Decode String | Stack | Two-Stack Iterative Nested Expression Decoder | O(L) | O(L) |
 | 399 | Evaluate Division | Graphs | Weighted Directed Graph + DFS Path Product | O(E + Q * (V + E)) | O(V + E) |
 | 410 | Split Array Largest Sum | Binary Search | Binary Search on Answer Space + Greedy Partition Check | O(n log(sum - max)) | O(1) |
@@ -176,6 +177,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 435 | Non-overlapping Intervals | Intervals | Greedy End-Time Interval Scheduling | O(n log n) | O(1) |
 | 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
+| 502 | IPO | Heap | Capital Sorting + Max-Heap Greedy Profit Selection | O(n log n + k log n) | O(n) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
 | 540 | Single Element in a Sorted Array | Binary Search | Binary Search on Even Index Pairs | O(log n) | O(1) |
 | 542 | 01 Matrix | 2-D DP | Two-Pass Dynamic Programming (Top-Left & Bottom-Right) | O(m * n) | O(1) |
@@ -202,6 +204,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 846 | Hand of Straights | Greedy | HashMap Chain-Start Greedy Reduction | O(n) | O(n) |
 | 853 | Car Fleet | Stack | Position Sorting + Monotonic Arrival-Time Tracking | O(n log n) | O(n) |
 | 875 | Koko Eating Bananas | Binary Search | Binary Search on Eating Speed Answer Space | O(n log maxPile) | O(1) |
+| 909 | Snakes and Ladders | Graphs | BFS with Boustrophedon Coordinate Mapping | O(n^2) | O(n^2) |
 | 918 | Maximum Sum Circular Subarray | Greedy | Kadane's Max & Min Subarray Complement | O(n) | O(1) |
 | 973 | K Closest Points to Origin | Heap | Randomized Quickselect (3-Way Partitioning) | O(n) avg | O(1) |
 | 981 | Time Based Key-Value Store | Binary Search | HashMap + Chronological ArrayList + Binary Search | O(1) set / O(log n) get | O(N) |
