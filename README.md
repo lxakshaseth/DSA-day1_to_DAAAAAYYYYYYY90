@@ -177,6 +177,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 435 | Non-overlapping Intervals | Intervals | Greedy End-Time Interval Scheduling | O(n log n) | O(1) |
 | 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
+| 502 | IPO | Heap | Capital Sorting + Max-Heap Greedy Profit Selection | O(n log n + k log n) | O(n) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
 | 540 | Single Element in a Sorted Array | Binary Search | Binary Search on Even Index Pairs | O(log n) | O(1) |
 | 542 | 01 Matrix | 2-D DP | Two-Pass Dynamic Programming (Top-Left & Bottom-Right) | O(m * n) | O(1) |
