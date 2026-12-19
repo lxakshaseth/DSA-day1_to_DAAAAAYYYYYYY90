@@ -78,6 +78,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 78 | Subsets | Backtracking | Recursive Backtracking / Bit Manipulation | O(n * 2^n) | O(n) |
 | 79 | Word Search | Backtracking | Backtracking / In-Place Matrix DFS | O(m * n * 3^L) | O(L) |
 | 84 | Largest Rectangle in Histogram | Stack | Monotonic Increasing Stack with Sentinel | O(n) | O(n) |
+| 88 | Merge Sorted Array | Two Pointers | Reverse Three-Pointer In-Place Merge | O(m + n) | O(1) |
 | 90 | Subsets II | Backtracking | Sorting + Backtracking with Duplicate Pruning | O(n * 2^n) | O(n) |
 | 91 | Decode Ways | 1-D DP | Space-Optimized 1-D Dynamic Programming | O(n) | O(1) |
 | 92 | Reverse Linked List II | Linked List | Single-Pass In-Place Pointer Reversal | O(n) | O(1) |
