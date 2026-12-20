@@ -65,6 +65,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 57 | Insert Interval | Intervals | Three-Phase Linear Merge | O(n) | O(n) |
 | 58 | Length of Last Word | Strings | Reverse Traversal | O(n) | O(1) |
 | 62 | Unique Paths | 2-D DP | Space-Optimized 1-D DP Array | O(m * n) | O(n) |
+| 63 | Unique Paths II | 2-D DP | Space-Optimized 1-D Rolling DP with Obstacles | O(m * n) | O(n) |
 | 64 | Minimum Path Sum | 2-D DP | Space-Optimized 1-D Rolling DP Array | O(m * n) | O(n) |
 | 66 | Plus One | Math & Geometry | Right-to-Left Carry Propagation | O(n) | O(1) |
 | 69 | Sqrt(x) | Binary Search | Binary Search (Overflow-Safe) | O(log x) | O(1) |
@@ -103,6 +104,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 133 | Clone Graph | Graphs | Recursive DFS with Visited HashMap | O(V + E) | O(V) |
 | 134 | Gas Station | Greedy | Single-Pass Greedy Tank Reset | O(n) | O(1) |
 | 136 | Single Number | Bit Manipulation | XOR Cancellation Identity | O(n) | O(1) |
+| 137 | Single Number II | Bit Manipulation | Bitwise Two-State Mod-3 Automaton | O(n) | O(1) |
 | 138 | Copy List with Random Pointer | Linked List | Three-Pass In-Place Interleaving and Decoupling | O(n) | O(1) |
 | 139 | Word Break | 1-D DP | Bottom-Up DP with HashSet Lookup | O(n^2 * k) | O(n) |
 | 140 | Word Break II | Backtracking | DFS with Memoization + HashSet Lookup | O(2^n * n) | O(2^n * n) |
@@ -115,6 +117,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 152 | Maximum Product Subarray | 1-D DP | Modified Kadane's Algorithm (Min / Max Tracking) | O(n) | O(1) |
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search | Modified Binary Search (Pivot Inflection) | O(log n) | O(1) |
 | 155 | Min Stack | Stack | Two-Stack Minimum Tracking | O(1) all ops | O(n) |
+| 162 | Find Peak Element | Binary Search | Binary Search on Gradient Slope | O(log n) | O(1) |
 | 167 | Two Sum II - Input Array Is Sorted | Two Pointers | Two Pointers (Left / Right) | O(n) | O(1) |
 | 169 | Majority Element | Arrays & Hashing | Boyer-Moore Voting Algorithm | O(n) | O(1) |
 | 179 | Largest Number | Greedy | Custom String Concatenation Comparator Sorting | O(n log n * k) | O(n * k) |
