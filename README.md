@@ -104,6 +104,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 133 | Clone Graph | Graphs | Recursive DFS with Visited HashMap | O(V + E) | O(V) |
 | 134 | Gas Station | Greedy | Single-Pass Greedy Tank Reset | O(n) | O(1) |
 | 136 | Single Number | Bit Manipulation | XOR Cancellation Identity | O(n) | O(1) |
+| 137 | Single Number II | Bit Manipulation | Bitwise Two-State Mod-3 Automaton | O(n) | O(1) |
 | 138 | Copy List with Random Pointer | Linked List | Three-Pass In-Place Interleaving and Decoupling | O(n) | O(1) |
 | 139 | Word Break | 1-D DP | Bottom-Up DP with HashSet Lookup | O(n^2 * k) | O(n) |
 | 140 | Word Break II | Backtracking | DFS with Memoization + HashSet Lookup | O(2^n * n) | O(2^n * n) |
