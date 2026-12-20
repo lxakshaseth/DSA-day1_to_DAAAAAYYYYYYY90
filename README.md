@@ -116,6 +116,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 152 | Maximum Product Subarray | 1-D DP | Modified Kadane's Algorithm (Min / Max Tracking) | O(n) | O(1) |
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search | Modified Binary Search (Pivot Inflection) | O(log n) | O(1) |
 | 155 | Min Stack | Stack | Two-Stack Minimum Tracking | O(1) all ops | O(n) |
+| 162 | Find Peak Element | Binary Search | Binary Search on Gradient Slope | O(log n) | O(1) |
 | 167 | Two Sum II - Input Array Is Sorted | Two Pointers | Two Pointers (Left / Right) | O(n) | O(1) |
 | 169 | Majority Element | Arrays & Hashing | Boyer-Moore Voting Algorithm | O(n) | O(1) |
 | 179 | Largest Number | Greedy | Custom String Concatenation Comparator Sorting | O(n log n * k) | O(n * k) |
