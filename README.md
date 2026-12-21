@@ -112,6 +112,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 143 | Reorder List | Linked List | Fast-Slow Middle Split + Reverse + Interleave Merge | O(n) | O(1) |
 | 146 | LRU Cache | Linked List | HashMap + Doubly Linked List | O(1) all ops | O(capacity) |
 | 148 | Sort List | Linked List | Bottom-Up Iterative Merge Sort | O(n log n) | O(1) |
+| 149 | Max Points on a Line | Math & Geometry | Anchor Enumeration + GCD-Reduced Slope Packing | O(n^2) | O(n) |
 | 150 | Evaluate Reverse Polish Notation | Stack | Stack-based Operand Evaluation | O(n) | O(n) |
 | 151 | Reverse Words in a String | Strings | Reverse Two-Pointer Word Extraction | O(n) | O(n) |
 | 152 | Maximum Product Subarray | 1-D DP | Modified Kadane's Algorithm (Min / Max Tracking) | O(n) | O(1) |
