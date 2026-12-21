@@ -103,6 +103,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 131 | Palindrome Partitioning | Backtracking | Backtracking with Two-Pointer Palindrome Validation | O(n * 2^n) | O(n) |
 | 133 | Clone Graph | Graphs | Recursive DFS with Visited HashMap | O(V + E) | O(V) |
 | 134 | Gas Station | Greedy | Single-Pass Greedy Tank Reset | O(n) | O(1) |
+| 135 | Candy | Greedy | Single-Pass Peak/Valley Slope Tracking | O(n) | O(1) |
 | 136 | Single Number | Bit Manipulation | XOR Cancellation Identity | O(n) | O(1) |
 | 137 | Single Number II | Bit Manipulation | Bitwise Two-State Mod-3 Automaton | O(n) | O(1) |
 | 138 | Copy List with Random Pointer | Linked List | Three-Pass In-Place Interleaving and Decoupling | O(n) | O(1) |
@@ -112,6 +113,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 143 | Reorder List | Linked List | Fast-Slow Middle Split + Reverse + Interleave Merge | O(n) | O(1) |
 | 146 | LRU Cache | Linked List | HashMap + Doubly Linked List | O(1) all ops | O(capacity) |
 | 148 | Sort List | Linked List | Bottom-Up Iterative Merge Sort | O(n log n) | O(1) |
+| 149 | Max Points on a Line | Math & Geometry | Anchor Enumeration + GCD-Reduced Slope Packing | O(n^2) | O(n) |
 | 150 | Evaluate Reverse Polish Notation | Stack | Stack-based Operand Evaluation | O(n) | O(n) |
 | 151 | Reverse Words in a String | Strings | Reverse Two-Pointer Word Extraction | O(n) | O(n) |
 | 152 | Maximum Product Subarray | 1-D DP | Modified Kadane's Algorithm (Min / Max Tracking) | O(n) | O(1) |
@@ -173,6 +175,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
 | 371 | Sum of Two Integers | Bit Manipulation | Bitwise Half-Adder (XOR Sum & AND Carry Shift) | O(1) | O(1) |
 | 373 | Find K Pairs with Smallest Sums | Heap | Min-Heap Multi-Way Sorted Merge | O(k log min(n1, k)) | O(min(n1, k)) |
+| 392 | Is Subsequence | Two Pointers | Two-Pointer Greedy Linear Matching | O(n) | O(1) |
 | 394 | Decode String | Stack | Two-Stack Iterative Nested Expression Decoder | O(L) | O(L) |
 | 399 | Evaluate Division | Graphs | Weighted Directed Graph + DFS Path Product | O(E + Q * (V + E)) | O(V + E) |
 | 410 | Split Array Largest Sum | Binary Search | Binary Search on Answer Space + Greedy Partition Check | O(n log(sum - max)) | O(1) |
