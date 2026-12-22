@@ -64,6 +64,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 56 | Merge Intervals | Intervals | Sorting + Single-Pass Merge | O(n log n) | O(n) |
 | 57 | Insert Interval | Intervals | Three-Phase Linear Merge | O(n) | O(n) |
 | 58 | Length of Last Word | Strings | Reverse Traversal | O(n) | O(1) |
+| 61 | Rotate List | Linked List | Circular Ring Linking & Tail Cut | O(n) | O(1) |
 | 62 | Unique Paths | 2-D DP | Space-Optimized 1-D DP Array | O(m * n) | O(n) |
 | 63 | Unique Paths II | 2-D DP | Space-Optimized 1-D Rolling DP with Obstacles | O(m * n) | O(n) |
 | 64 | Minimum Path Sum | 2-D DP | Space-Optimized 1-D Rolling DP Array | O(m * n) | O(n) |
