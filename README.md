@@ -140,6 +140,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 216 | Combination Sum III | Backtracking | Backtracking with Bounded Digits & Sum Pruning | O(k * C(9, k)) | O(k) |
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
 | 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
+| 224 | Basic Calculator | Stack | Stack Context & Sign Saving on Parentheses | O(n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 227 | Basic Calculator II | Stack | Single-Pass Stack-Free Precedence Tracking | O(n) | O(1) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
