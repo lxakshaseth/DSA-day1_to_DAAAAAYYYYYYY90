@@ -80,6 +80,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 78 | Subsets | Backtracking | Recursive Backtracking / Bit Manipulation | O(n * 2^n) | O(n) |
 | 79 | Word Search | Backtracking | Backtracking / In-Place Matrix DFS | O(m * n * 3^L) | O(L) |
 | 84 | Largest Rectangle in Histogram | Stack | Monotonic Increasing Stack with Sentinel | O(n) | O(n) |
+| 86 | Partition List | Linked List | Two-Chain Dummy Head Splitting | O(n) | O(1) |
 | 88 | Merge Sorted Array | Two Pointers | Reverse Three-Pointer In-Place Merge | O(m + n) | O(1) |
 | 90 | Subsets II | Backtracking | Sorting + Backtracking with Duplicate Pruning | O(n * 2^n) | O(n) |
 | 91 | Decode Ways | 1-D DP | Space-Optimized 1-D Dynamic Programming | O(n) | O(1) |
@@ -100,6 +101,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 125 | Valid Palindrome | Two Pointers | Two Pointers with Alphanumeric Filtering | O(n) | O(1) |
 | 127 | Word Ladder | Graphs | Bidirectional Breadth-First Search (BFS) | O(N * L * 26) | O(N * L) |
 | 128 | Longest Consecutive Sequence | Arrays & Hashing | HashSet Sequence Start Check | O(n) | O(n) |
+| 129 | Sum Root to Leaf Numbers | Trees | Pre-Order DFS Path Accumulation | O(n) | O(h) |
 | 130 | Surrounded Regions | Graphs | Reverse Boundary DFS / Safe Cell Marking | O(m * n) | O(m * n) |
 | 131 | Palindrome Partitioning | Backtracking | Backtracking with Two-Pointer Palindrome Validation | O(n * 2^n) | O(n) |
 | 133 | Clone Graph | Graphs | Recursive DFS with Visited HashMap | O(V + E) | O(V) |
