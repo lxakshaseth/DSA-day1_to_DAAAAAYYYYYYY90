@@ -128,6 +128,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 162 | Find Peak Element | Binary Search | Binary Search on Gradient Slope | O(log n) | O(1) |
 | 167 | Two Sum II - Input Array Is Sorted | Two Pointers | Two Pointers (Left / Right) | O(n) | O(1) |
 | 169 | Majority Element | Arrays & Hashing | Boyer-Moore Voting Algorithm | O(n) | O(1) |
+| 173 | Binary Search Tree Iterator | Trees | Controlled Iterative In-Order Stack | O(1) amortized | O(h) |
 | 179 | Largest Number | Greedy | Custom String Concatenation Comparator Sorting | O(n log n * k) | O(n * k) |
 | 189 | Rotate Array | Arrays & Hashing | Three-Step In-Place Array Reversal | O(n) | O(1) |
 | 190 | Reverse Bits | Bit Manipulation | Bitwise Shift and Masking | O(1) | O(1) |
