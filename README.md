@@ -90,6 +90,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 99 | Recover Binary Search Tree | Trees | In-Order Traversal Anomaly Detection / Morris Traversal | O(n) | O(1) Morris / O(h) DFS |
 | 100 | Same Tree | Trees | Recursive DFS Structural Equality | O(n) | O(h) |
 | 102 | Binary Tree Level Order Traversal | Trees | BFS Queue Level-by-Level | O(n) | O(n) |
+| 103 | Binary Tree Zigzag Level Order Traversal | Trees | BFS with Alternating Head/Tail Deque Insertion | O(n) | O(n) |
 | 104 | Maximum Depth of Binary Tree | Trees | Recursive Depth-First Search | O(n) | O(h) |
 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | Trees | Divide and Conquer + HashMap Lookup | O(n) | O(n) |
 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | Trees | Divide and Conquer + HashMap Lookup | O(n) | O(n) |
