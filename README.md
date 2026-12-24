@@ -35,6 +35,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 14 | Longest Common Prefix | Strings | Vertical String Scanning | O(S) | O(1) |
 | 15 | 3Sum | Two Pointers | Sorting + Two Pointers | O(n^2) | O(1) |
 | 17 | Letter Combinations of a Phone Number | Backtracking | Backtracking / Depth-First Search | O(n * 4^n) | O(n) |
+| 18 | 4Sum | Two Pointers | Sorting + Two Pointers with Bounds Pruning | O(n^3) | O(1) |
 | 19 | Remove Nth Node From End of List | Linked List | Two Pointers (Fast & Slow) + Dummy Head | O(L) | O(1) |
 | 20 | Valid Parentheses | Stack | Stack matching | O(n) | O(n) |
 | 21 | Merge Two Sorted Lists | Linked List | Dummy Node + Two Pointers | O(n + m) | O(1) |
@@ -90,11 +91,14 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 99 | Recover Binary Search Tree | Trees | In-Order Traversal Anomaly Detection / Morris Traversal | O(n) | O(1) Morris / O(h) DFS |
 | 100 | Same Tree | Trees | Recursive DFS Structural Equality | O(n) | O(h) |
 | 102 | Binary Tree Level Order Traversal | Trees | BFS Queue Level-by-Level | O(n) | O(n) |
+| 103 | Binary Tree Zigzag Level Order Traversal | Trees | BFS with Alternating Head/Tail Deque Insertion | O(n) | O(n) |
 | 104 | Maximum Depth of Binary Tree | Trees | Recursive Depth-First Search | O(n) | O(h) |
 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | Trees | Divide and Conquer + HashMap Lookup | O(n) | O(n) |
 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | Trees | Divide and Conquer + HashMap Lookup | O(n) | O(n) |
 | 110 | Balanced Binary Tree | Trees | Bottom-Up Post-Order DFS (Short-Circuit Sentinel) | O(n) | O(h) |
+| 114 | Flatten Binary Tree to Linked List | Trees | Morris-Style Rightmost Predecessor Relinking | O(n) | O(1) |
 | 115 | Distinct Subsequences | 2-D DP | Space-Optimized 1-D Dynamic Programming | O(m * n) | O(n) |
+| 117 | Populating Next Right Pointers in Each Node II | Trees | O(1) Space Iterative Level Sentinel Traversal | O(n) | O(1) |
 | 120 | Triangle | 2-D DP | Bottom-Up Space-Optimized 1-D DP | O(n^2) | O(n) |
 | 121 | Best Time to Buy and Sell Stock | Sliding Window | One-Pass Minimum Price Tracking | O(n) | O(1) |
 | 124 | Binary Tree Maximum Path Sum | Trees | Post-Order DFS with Subtree Gain Pruning | O(n) | O(h) |
@@ -125,6 +129,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 162 | Find Peak Element | Binary Search | Binary Search on Gradient Slope | O(log n) | O(1) |
 | 167 | Two Sum II - Input Array Is Sorted | Two Pointers | Two Pointers (Left / Right) | O(n) | O(1) |
 | 169 | Majority Element | Arrays & Hashing | Boyer-Moore Voting Algorithm | O(n) | O(1) |
+| 173 | Binary Search Tree Iterator | Trees | Controlled Iterative In-Order Stack | O(1) amortized | O(h) |
 | 179 | Largest Number | Greedy | Custom String Concatenation Comparator Sorting | O(n log n * k) | O(n * k) |
 | 189 | Rotate Array | Arrays & Hashing | Three-Step In-Place Array Reversal | O(n) | O(1) |
 | 190 | Reverse Bits | Bit Manipulation | Bitwise Shift and Masking | O(1) | O(1) |
@@ -143,6 +148,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 216 | Combination Sum III | Backtracking | Backtracking with Bounded Digits & Sum Pruning | O(k * C(9, k)) | O(k) |
 | 217 | Contains Duplicate | Arrays & Hashing | Array Sorting / HashSet | O(n log n) | O(1) |
 | 221 | Maximal Square | 2-D DP | Space-Optimized 1-D DP with Diagonal Tracking | O(m * n) | O(n) |
+| 222 | Count Complete Tree Nodes | Trees | Iterative Subtree Height Binary Search | O((log n)^2) | O(1) |
 | 224 | Basic Calculator | Stack | Stack Context & Sign Saving on Parentheses | O(n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 227 | Basic Calculator II | Stack | Single-Pass Stack-Free Precedence Tracking | O(n) | O(1) |
