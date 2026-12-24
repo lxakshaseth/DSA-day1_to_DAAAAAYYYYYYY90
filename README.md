@@ -35,6 +35,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 14 | Longest Common Prefix | Strings | Vertical String Scanning | O(S) | O(1) |
 | 15 | 3Sum | Two Pointers | Sorting + Two Pointers | O(n^2) | O(1) |
 | 17 | Letter Combinations of a Phone Number | Backtracking | Backtracking / Depth-First Search | O(n * 4^n) | O(n) |
+| 18 | 4Sum | Two Pointers | Sorting + Two Pointers with Bounds Pruning | O(n^3) | O(1) |
 | 19 | Remove Nth Node From End of List | Linked List | Two Pointers (Fast & Slow) + Dummy Head | O(L) | O(1) |
 | 20 | Valid Parentheses | Stack | Stack matching | O(n) | O(n) |
 | 21 | Merge Two Sorted Lists | Linked List | Dummy Node + Two Pointers | O(n + m) | O(1) |
