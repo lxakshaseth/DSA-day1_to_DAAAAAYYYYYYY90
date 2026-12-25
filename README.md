@@ -185,6 +185,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 355 | Design Twitter | Heap | Multi-User Linked List News Feed Merge with Max-Heap | O(1) post / O(k log k) feed | O(U + T) |
 | 371 | Sum of Two Integers | Bit Manipulation | Bitwise Half-Adder (XOR Sum & AND Carry Shift) | O(1) | O(1) |
 | 373 | Find K Pairs with Smallest Sums | Heap | Min-Heap Multi-Way Sorted Merge | O(k log min(n1, k)) | O(min(n1, k)) |
+| 380 | Insert Delete GetRandom O(1) | Arrays & Hashing | HashMap + ArrayList Swap-With-Last Removal | O(1) avg | O(n) |
 | 392 | Is Subsequence | Two Pointers | Two-Pointer Greedy Linear Matching | O(n) | O(1) |
 | 394 | Decode String | Stack | Two-Stack Iterative Nested Expression Decoder | O(L) | O(L) |
 | 399 | Evaluate Division | Graphs | Weighted Directed Graph + DFS Path Product | O(E + Q * (V + E)) | O(V + E) |
