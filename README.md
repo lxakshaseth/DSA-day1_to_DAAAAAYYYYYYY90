@@ -47,6 +47,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 31 | Next Permutation | Two Pointers | Rightmost Pivot Swap + In-Place Suffix Reversal | O(n) | O(1) |
 | 32 | Longest Valid Parentheses | Stack | Two-Pass Bidirectional Scan | O(n) | O(1) |
 | 33 | Search in Rotated Sorted Array | Binary Search | Modified Binary Search | O(log n) | O(1) |
+| 34 | Find First and Last Position of Element in Sorted Array | Binary Search | Dual Binary Search (First & Last Boundaries) | O(log n) | O(1) |
 | 36 | Valid Sudoku | Arrays & Hashing | Single-Pass Boolean Lookup Arrays | O(1) | O(1) |
 | 39 | Combination Sum | Backtracking | Backtracking with element reuse | O(2^(target/min)) | O(target/min) |
 | 40 | Combination Sum II | Backtracking | Sorting + Backtracking with Duplicate and Exceeded-Sum Pruning | O(2^n) | O(n) |
@@ -90,6 +91,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 98 | Validate Binary Search Tree | Trees | Recursive Range Validation (min, max) | O(n) | O(h) |
 | 99 | Recover Binary Search Tree | Trees | In-Order Traversal Anomaly Detection / Morris Traversal | O(n) | O(1) Morris / O(h) DFS |
 | 100 | Same Tree | Trees | Recursive DFS Structural Equality | O(n) | O(h) |
+| 101 | Symmetric Tree | Trees | Recursive Mirror Subtree Validation | O(n) | O(h) |
 | 102 | Binary Tree Level Order Traversal | Trees | BFS Queue Level-by-Level | O(n) | O(n) |
 | 103 | Binary Tree Zigzag Level Order Traversal | Trees | BFS with Alternating Head/Tail Deque Insertion | O(n) | O(n) |
 | 104 | Maximum Depth of Binary Tree | Trees | Recursive Depth-First Search | O(n) | O(h) |
@@ -101,6 +103,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 117 | Populating Next Right Pointers in Each Node II | Trees | O(1) Space Iterative Level Sentinel Traversal | O(n) | O(1) |
 | 120 | Triangle | 2-D DP | Bottom-Up Space-Optimized 1-D DP | O(n^2) | O(n) |
 | 121 | Best Time to Buy and Sell Stock | Sliding Window | One-Pass Minimum Price Tracking | O(n) | O(1) |
+| 122 | Best Time to Buy and Sell Stock II | Greedy | Single-Pass Positive Slope Accumulation | O(n) | O(1) |
 | 124 | Binary Tree Maximum Path Sum | Trees | Post-Order DFS with Subtree Gain Pruning | O(n) | O(h) |
 | 125 | Valid Palindrome | Two Pointers | Two Pointers with Alphanumeric Filtering | O(n) | O(1) |
 | 127 | Word Ladder | Graphs | Bidirectional Breadth-First Search (BFS) | O(N * L * 26) | O(N * L) |
