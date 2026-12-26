@@ -47,6 +47,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 31 | Next Permutation | Two Pointers | Rightmost Pivot Swap + In-Place Suffix Reversal | O(n) | O(1) |
 | 32 | Longest Valid Parentheses | Stack | Two-Pass Bidirectional Scan | O(n) | O(1) |
 | 33 | Search in Rotated Sorted Array | Binary Search | Modified Binary Search | O(log n) | O(1) |
+| 34 | Find First and Last Position of Element in Sorted Array | Binary Search | Dual Binary Search (First & Last Boundaries) | O(log n) | O(1) |
 | 36 | Valid Sudoku | Arrays & Hashing | Single-Pass Boolean Lookup Arrays | O(1) | O(1) |
 | 39 | Combination Sum | Backtracking | Backtracking with element reuse | O(2^(target/min)) | O(target/min) |
 | 40 | Combination Sum II | Backtracking | Sorting + Backtracking with Duplicate and Exceeded-Sum Pruning | O(2^n) | O(n) |
