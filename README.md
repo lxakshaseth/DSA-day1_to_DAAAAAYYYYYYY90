@@ -101,6 +101,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 117 | Populating Next Right Pointers in Each Node II | Trees | O(1) Space Iterative Level Sentinel Traversal | O(n) | O(1) |
 | 120 | Triangle | 2-D DP | Bottom-Up Space-Optimized 1-D DP | O(n^2) | O(n) |
 | 121 | Best Time to Buy and Sell Stock | Sliding Window | One-Pass Minimum Price Tracking | O(n) | O(1) |
+| 122 | Best Time to Buy and Sell Stock II | Greedy | Single-Pass Positive Slope Accumulation | O(n) | O(1) |
 | 124 | Binary Tree Maximum Path Sum | Trees | Post-Order DFS with Subtree Gain Pruning | O(n) | O(h) |
 | 125 | Valid Palindrome | Two Pointers | Two Pointers with Alphanumeric Filtering | O(n) | O(1) |
 | 127 | Word Ladder | Graphs | Bidirectional Breadth-First Search (BFS) | O(N * L * 26) | O(N * L) |
