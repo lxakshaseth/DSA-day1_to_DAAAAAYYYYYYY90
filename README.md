@@ -81,6 +81,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 77 | Combinations | Backtracking | Backtracking with Pruning | O(k * C(n, k)) | O(k) |
 | 78 | Subsets | Backtracking | Recursive Backtracking / Bit Manipulation | O(n * 2^n) | O(n) |
 | 79 | Word Search | Backtracking | Backtracking / In-Place Matrix DFS | O(m * n * 3^L) | O(L) |
+| 82 | Remove Duplicates from Sorted List II | Linked List | Dummy Head + Lookahead Duplicate Block Skip | O(n) | O(1) |
 | 84 | Largest Rectangle in Histogram | Stack | Monotonic Increasing Stack with Sentinel | O(n) | O(n) |
 | 86 | Partition List | Linked List | Two-Chain Dummy Head Splitting | O(n) | O(1) |
 | 88 | Merge Sorted Array | Two Pointers | Reverse Three-Pointer In-Place Merge | O(m + n) | O(1) |
@@ -144,6 +145,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 206 | Reverse Linked List | Linked List | Iterative Three Pointers (prev, curr, next) | O(n) | O(1) |
 | 207 | Course Schedule | Graphs | Kahn's Algorithm (Topological Sort BFS) | O(V + E) | O(V + E) |
 | 208 | Implement Trie (Prefix Tree) | Tries | 26-Way Array TrieNode Tree | O(L) per op | O(N * L) |
+| 209 | Minimum Size Subarray Sum | Sliding Window | Variable-Size Sliding Window | O(n) | O(1) |
 | 211 | Design Add and Search Words Data Structure | Tries | Prefix Tree (Trie) + Wildcard DFS | O(L) add / O(26^k * L) search | O(N * L) |
 | 212 | Word Search II | Tries | Prefix Tree (Trie) + Matrix DFS + Leaf Pruning | O(M * N * 3^L) | O(W * L) |
 | 213 | House Robber II | 1-D DP | Two-Pass Space-Optimized Circular DP | O(n) | O(1) |
