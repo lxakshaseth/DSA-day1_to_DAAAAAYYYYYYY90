@@ -137,6 +137,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 169 | Majority Element | Arrays & Hashing | Boyer-Moore Voting Algorithm | O(n) | O(1) |
 | 173 | Binary Search Tree Iterator | Trees | Controlled Iterative In-Order Stack | O(1) amortized | O(h) |
 | 179 | Largest Number | Greedy | Custom String Concatenation Comparator Sorting | O(n log n * k) | O(n * k) |
+| 188 | Best Time to Buy and Sell Stock IV | 1-D DP | K-Transaction State DP + Unlimited Greedy Bypass | O(n * min(k, n)) | O(min(k, n)) |
 | 189 | Rotate Array | Arrays & Hashing | Three-Step In-Place Array Reversal | O(n) | O(1) |
 | 190 | Reverse Bits | Bit Manipulation | Bitwise Shift and Masking | O(1) | O(1) |
 | 191 | Number of 1 Bits | Bit Manipulation | Brian Kernighan's n & (n - 1) | O(k) | O(1) |
