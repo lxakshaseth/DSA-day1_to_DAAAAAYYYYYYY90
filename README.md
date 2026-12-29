@@ -73,6 +73,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 66 | Plus One | Math & Geometry | Right-to-Left Carry Propagation | O(n) | O(1) |
 | 69 | Sqrt(x) | Binary Search | Binary Search (Overflow-Safe) | O(log x) | O(1) |
 | 70 | Climbing Stairs | 1-D DP | Fibonacci Rolling Variables | O(n) | O(1) |
+| 71 | Simplify Path | Stack | Linear Segment Parsing with Deque Stack | O(n) | O(n) |
 | 72 | Edit Distance | 2-D DP | Space-Optimized 1-D Rolling DP Array | O(m * n) | O(min(m, n)) |
 | 73 | Set Matrix Zeroes | Math & Geometry | In-Place Row & Column Markers | O(m * n) | O(1) |
 | 74 | Search a 2D Matrix | Binary Search | Virtual 1-D Binary Search | O(log(m * n)) | O(1) |
@@ -105,6 +106,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 120 | Triangle | 2-D DP | Bottom-Up Space-Optimized 1-D DP | O(n^2) | O(n) |
 | 121 | Best Time to Buy and Sell Stock | Sliding Window | One-Pass Minimum Price Tracking | O(n) | O(1) |
 | 122 | Best Time to Buy and Sell Stock II | Greedy | Single-Pass Positive Slope Accumulation | O(n) | O(1) |
+| 123 | Best Time to Buy and Sell Stock III | 1-D DP | Single-Pass Four-State Machine DP | O(n) | O(1) |
 | 124 | Binary Tree Maximum Path Sum | Trees | Post-Order DFS with Subtree Gain Pruning | O(n) | O(h) |
 | 125 | Valid Palindrome | Two Pointers | Two Pointers with Alphanumeric Filtering | O(n) | O(1) |
 | 127 | Word Ladder | Graphs | Bidirectional Breadth-First Search (BFS) | O(N * L * 26) | O(N * L) |
@@ -135,6 +137,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 169 | Majority Element | Arrays & Hashing | Boyer-Moore Voting Algorithm | O(n) | O(1) |
 | 173 | Binary Search Tree Iterator | Trees | Controlled Iterative In-Order Stack | O(1) amortized | O(h) |
 | 179 | Largest Number | Greedy | Custom String Concatenation Comparator Sorting | O(n log n * k) | O(n * k) |
+| 188 | Best Time to Buy and Sell Stock IV | 1-D DP | K-Transaction State DP + Unlimited Greedy Bypass | O(n * min(k, n)) | O(min(k, n)) |
 | 189 | Rotate Array | Arrays & Hashing | Three-Step In-Place Array Reversal | O(n) | O(1) |
 | 190 | Reverse Bits | Bit Manipulation | Bitwise Shift and Masking | O(1) | O(1) |
 | 191 | Number of 1 Bits | Bit Manipulation | Brian Kernighan's n & (n - 1) | O(k) | O(1) |
