@@ -161,6 +161,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 227 | Basic Calculator II | Stack | Single-Pass Stack-Free Precedence Tracking | O(n) | O(1) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
+| 232 | Implement Queue using Stacks | Stack | Amortized O(1) Two-Stack Lazy Transfer | O(1) amortized | O(n) |
 | 234 | Palindrome Linked List | Linked List | Fast-Slow Split + In-Place Second-Half Reversal | O(n) | O(1) |
 | 235 | Lowest Common Ancestor of a BST | Trees | Iterative BST Split Point Search | O(h) | O(1) |
 | 236 | Lowest Common Ancestor of a Binary Tree | Trees | Recursive Post-Order DFS (LCA Split Point) | O(n) | O(h) |
@@ -207,6 +208,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 502 | IPO | Heap | Capital Sorting + Max-Heap Greedy Profit Selection | O(n log n + k log n) | O(n) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
+| 530 | Minimum Absolute Difference in BST | Trees | In-Order DFS Adjacent Delta Tracking | O(n) | O(h) |
 | 540 | Single Element in a Sorted Array | Binary Search | Binary Search on Even Index Pairs | O(log n) | O(1) |
 | 542 | 01 Matrix | 2-D DP | Two-Pass Dynamic Programming (Top-Left & Bottom-Right) | O(m * n) | O(1) |
 | 543 | Diameter of Binary Tree | Trees | Post-Order DFS / Subtree Depth Aggregation | O(n) | O(h) |
