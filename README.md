@@ -160,6 +160,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 224 | Basic Calculator | Stack | Stack Context & Sign Saving on Parentheses | O(n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 227 | Basic Calculator II | Stack | Single-Pass Stack-Free Precedence Tracking | O(n) | O(1) |
+| 228 | Summary Ranges | Intervals | Single-Pass Contiguous Range Grouping | O(n) | O(1) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
 | 232 | Implement Queue using Stacks | Stack | Amortized O(1) Two-Stack Lazy Transfer | O(1) amortized | O(n) |
 | 234 | Palindrome Linked List | Linked List | Fast-Slow Split + In-Place Second-Half Reversal | O(n) | O(1) |
