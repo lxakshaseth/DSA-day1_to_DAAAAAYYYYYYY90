@@ -149,6 +149,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 207 | Course Schedule | Graphs | Kahn's Algorithm (Topological Sort BFS) | O(V + E) | O(V + E) |
 | 208 | Implement Trie (Prefix Tree) | Tries | 26-Way Array TrieNode Tree | O(L) per op | O(N * L) |
 | 209 | Minimum Size Subarray Sum | Sliding Window | Variable-Size Sliding Window | O(n) | O(1) |
+| 210 | Course Schedule II | Graphs | Kahn's Algorithm (BFS Topological Ordering) | O(V + E) | O(V + E) |
 | 211 | Design Add and Search Words Data Structure | Tries | Prefix Tree (Trie) + Wildcard DFS | O(L) add / O(26^k * L) search | O(N * L) |
 | 212 | Word Search II | Tries | Prefix Tree (Trie) + Matrix DFS + Leaf Pruning | O(M * N * 3^L) | O(W * L) |
 | 213 | House Robber II | 1-D DP | Two-Pass Space-Optimized Circular DP | O(n) | O(1) |
@@ -160,6 +161,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 224 | Basic Calculator | Stack | Stack Context & Sign Saving on Parentheses | O(n) | O(n) |
 | 226 | Invert Binary Tree | Trees | Recursive DFS Subtree Swap | O(n) | O(h) |
 | 227 | Basic Calculator II | Stack | Single-Pass Stack-Free Precedence Tracking | O(n) | O(1) |
+| 228 | Summary Ranges | Intervals | Single-Pass Contiguous Range Grouping | O(n) | O(1) |
 | 230 | Kth Smallest Element in a BST | Trees | Iterative In-Order Traversal with Stack | O(H + k) | O(H) |
 | 232 | Implement Queue using Stacks | Stack | Amortized O(1) Two-Stack Lazy Transfer | O(1) amortized | O(n) |
 | 234 | Palindrome Linked List | Linked List | Fast-Slow Split + In-Place Second-Half Reversal | O(n) | O(1) |
@@ -205,6 +207,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 424 | Longest Repeating Character Replacement | Sliding Window | Sliding Window + Character Frequency Array | O(n) | O(1) |
 | 435 | Non-overlapping Intervals | Intervals | Greedy End-Time Interval Scheduling | O(n log n) | O(1) |
 | 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
+| 452 | Minimum Number of Arrows to Burst Balloons | Intervals | Greedy End-Coordinate Interval Scheduling | O(n log n) | O(1) |
 | 494 | Target Sum | 1-D DP | Mathematical Reduction to 0/1 Subset Sum DP | O(n * S) | O(S) |
 | 502 | IPO | Heap | Capital Sorting + Max-Heap Greedy Profit Selection | O(n log n + k log n) | O(n) |
 | 518 | Coin Change II | 1-D DP | Unbounded Knapsack Dynamic Programming | O(n * amount) | O(amount) |
