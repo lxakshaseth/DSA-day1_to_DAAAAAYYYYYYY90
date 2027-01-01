@@ -205,6 +205,7 @@ A structured and comprehensive 90-day Data Structures and Algorithms repository 
 | 416 | Partition Equal Subset Sum | 1-D DP | 0/1 Knapsack Space-Optimized DP | O(n * target) | O(target) |
 | 417 | Pacific Atlantic Water Flow | Graphs | Reverse Multi-Source DFS from Ocean Borders | O(m * n) | O(m * n) |
 | 424 | Longest Repeating Character Replacement | Sliding Window | Sliding Window + Character Frequency Array | O(n) | O(1) |
+| 433 | Minimum Genetic Mutation | Graphs | Breadth-First Search (BFS) over Gene Bank States | O(B * L * 4) | O(B) |
 | 435 | Non-overlapping Intervals | Intervals | Greedy End-Time Interval Scheduling | O(n log n) | O(1) |
 | 438 | Find All Anagrams in a String | Sliding Window | Fixed-Size Window with 26-Letter Matches Counter | O(n) | O(1) |
 | 452 | Minimum Number of Arrows to Burst Balloons | Intervals | Greedy End-Coordinate Interval Scheduling | O(n log n) | O(1) |
